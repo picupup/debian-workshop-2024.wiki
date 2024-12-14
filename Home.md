@@ -184,7 +184,7 @@ Beispiel:
 ```bash
 echo "Hallo" > /var/www/html/hallo.txt
 ```
-# 8. Skripte Serverweit zugänglich machen
+# 7. Skripte Serverweit zugänglich machen
 Erstellen sie ein Skript mit sudo unter `/usr/local/bin/` und machen sie es für alle Nutzern ausführbar. Und testen sie es.
 
 Hier ist ein Beispiel:
@@ -201,7 +201,7 @@ hallo.sh
 
 ```
 
-# 9. Git nutzer erstellen
+# 8. Git nutzer erstellen
 Hier klonen wir ein paar Skripte. Damit kann man gruppen, Nutzer und git (gitterbret) Nutzer erstellen und benutzen:
 
 1. Git Nutzer erstellen:
