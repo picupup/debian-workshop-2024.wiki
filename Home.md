@@ -6,7 +6,7 @@ Dieser Anleitung findest du auch unter:
 
 ![Barcode of doc](https://github.com/picupup/debian-workshop-2024/raw/main/doc/barcode.png)
 
-**Markdown**: [github.com/picupup/debian-workshop-2024/blob/main/doc/README.md](https://github.com/picupup/debian-workshop-2024/blob/main/doc/README.md) 
+**Markdown**: [https://github.com/picupup/debian-workshop-2024/wiki](https://github.com/picupup/debian-workshop-2024/wiki) 
 
 **PDF**: [erfanmedia.de/debian/workshop/debian-workshop.pdf](https://erfanmedia.de/debian/workshop/debian-workshop.pdf)
 
