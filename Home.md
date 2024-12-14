@@ -378,7 +378,7 @@ Die Logs der automatischen Updated findest du hier:
 sudo less /var/log/unattended-upgrades/unattended-upgrades.log
 ```
 
-# 12. Schutz vor Brute-Force-Angriffen mit Fail2Ban - Für Zuhause
+# 11. Schutz vor Brute-Force-Angriffen mit Fail2Ban - Für Zuhause
 Dies funktioniert nicht auf dem Workshop server.
 
 Fail2Ban schützt den Server vor automatisierten Login-Versuchen.
